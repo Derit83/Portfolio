@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trần Đình Bình Minh - Fullstack Developer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Three.js Background -->
+    <canvas id="webgl-canvas"></canvas>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-logo">
+            <span class="glitch" data-text="TDBM">DERIT</span>
+        </div>
+        <div class="nav-links">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title scramble" data-text="Trần Đình Bình Minh">Trần Đình Bình Minh</h1>
+            <p class="hero-subtitle typewriter">Fullstack Developer</p>
+            <div class="hero-quote">
+                <p class="fade-in">"People who can't control their minds are slaves of their own thoughts."</p>
+            </div>
+            <a href="#contact" class="cta-button">
+                <span>Get In Touch</span>
+                <div class="button-border"></div>
+            </a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title scramble" data-text="[ About Me ]">[ About Me ]</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <img src="img/Derit5.jpg" alt="Trần Đình Bình Minh" />
+                    </div>
+                </div>
+                <div class="about-text">
+                    <p class="reveal-text">Versatile and tech-driven university student with experience in Web API development, Java Spring Boot, Unity, Firebase, Azure Web App, and Azure Database hosting.</p>
+                    <p class="reveal-text">Proficient in C#, Java, and C, with a solid understanding of MongoDB and SQL Server. Strong analytical and teamwork skills with a passion for developing reliable, high-performance software solutions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title scramble" data-text="[ Tech Stack ]">[ Tech Stack ]</h2>
+            <div class="skills-grid">
+                <div class="skill-card" data-skill="C#">
+                    <div class="skill-icon">{C#}</div>
+                    <h3>C#</h3>
+                    <div class="skill-particles"></div>
+                </div>
+                <div class="skill-card" data-skill="Java">
+                    <div class="skill-icon">{Java}</div>
+                    <h3>Java</h3>
+                    <div class="skill-particles"></div>
+                </div>
+                <div class="skill-card" data-skill="ASP.NET">
+                    <div class="skill-icon">{ASP.NET}</div>
+                    <h3>ASP.NET MVC/API</h3>
+                    <div class="skill-particles"></div>
+                </div>
+                <div class="skill-card" data-skill="Spring Boot">
+                    <div class="skill-icon">{Spring}</div>
+                    <h3>Spring Boot</h3>
+                    <div class="skill-particles"></div>
+                </div>
+                <div class="skill-card" data-skill="React">
+                    <div class="skill-icon">{React}</div>
+                    <h3>React</h3>
+                    <div class="skill-particles"></div>
+                </div>
+                <div class="skill-card" data-skill="JavaScript">
+                    <div class="skill-icon">{JS}</div>
+                    <h3>JavaScript</h3>
+                    <div class="skill-particles"></div>
+                </div>
+            </div>
+            
+            <h3 class="subsection-title scramble" data-text="[ Core Skills ]">[ Core Skills ]</h3>
+            <div class="core-skills">
+                <div class="skill-tag">Teamwork</div>
+                <div class="skill-tag">Problem Solving</div>
+                <div class="skill-tag">System Design</div>
+                <div class="skill-tag">API Development</div>
+                <div class="skill-tag">Database Design</div>
+                <div class="skill-tag">Agile Methodology</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title scramble" data-text="[ Featured Projects ]">[ Featured Projects ]</h2>
+            <div class="projects-grid">
+                <div class="project-card" data-project="1">
+                    <div class="project-number">01</div>
+                    <h3 class="project-title">Bondify</h3>
+                    <p class="project-desc">A modern dating platform connecting people through meaningful interactions and shared interests.</p>
+                    <div class="project-tech">
+                        <span>Java</span>
+                        <span>JavaScript</span>
+                        <span>Spring Boot</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">View Project →</a>
+                    </div>
+                    <div class="project-3d-bg"></div>
+                </div>
+
+                <div class="project-card" data-project="2">
+                    <div class="project-number">02</div>
+                    <h3 class="project-title">Up4Bids</h3>
+                    <p class="project-desc">An e-commerce auction platform for trading secondhand items, antiques, and rare collectibles with real-time bidding.</p>
+                    <div class="project-tech">
+                        <span>C#</span>
+                        <span>ASP.NET Razor</span>
+                        <span>Web API</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">View Project →</a>
+                    </div>
+                    <div class="project-3d-bg"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title scramble" data-text="[ Get In Touch ]">[ Get In Touch ]</h2>
+            <div class="contact-content">
+                <p class="contact-text">Interested in working together? Let's connect and build something amazing.</p>
+                <div class="contact-links">
+                    <a href="mailto:kunshtran@gmail.com" class="contact-link">
+                        <span class="link-label">Email</span>
+                        <span class="link-value">kunshtran@gmail.com</span>
+                    </a>
+                    <a href="https://github.com/Derit83" target="_blank" class="contact-link">
+                        <span class="link-label">GitHub</span>
+                        <span class="link-value">github.com/Derit83</span>
+                    </a>
+                    <a href="https://linkedin.com/in/tran-dinh-binh-minh-5542462a0" target="_blank" class="contact-link">
+                        <span class="link-label">LinkedIn</span>
+                        <span class="link-value">linkedin.com/in/tran-dinh-binh-minh</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2024 Trần Đình Bình Minh. Crafted with precision.</p>
+    </footer>
+
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
